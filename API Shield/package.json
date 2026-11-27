@@ -1,0 +1,60 @@
+{
+  "name": "api-shield",
+  "version": "0.1.0",
+  "description": "A production-ready Express middleware toolkit for securing, monitoring, and protecting REST APIs.",
+  "keywords": [
+    "express",
+    "middleware",
+    "security",
+    "api",
+    "rate-limit",
+    "jwt",
+    "nodejs",
+    "typescript",
+    "express-security",
+    "logging",
+    "monitoring",
+    "rate-limiter"
+  ],
+  "homepage": "https://github.com/INVINCIBLE06/api-shield#readme",
+  "bugs": {
+    "url": "https://github.com/INVINCIBLE06/api-shield/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/INVINCIBLE06/api-shield.git"
+  },
+  "license": "MIT",
+  "author": "Saurabh Pande",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint .",
+    "test": "jest"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "dependencies": {},
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/jest": "^30.0.0",
+    "eslint": "^10.6.0",
+    "jest": "^30.4.2",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  }
+}
